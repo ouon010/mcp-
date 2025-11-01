@@ -36,15 +36,15 @@
     "ai": "^5.0.26"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "^2.0.22",
-    "@ai-sdk/azure": "^2.0.42",
-    "@ai-sdk/deepseek": "^1.0.20",
-    "@ai-sdk/openai": "^2.0.42",
-    "@ai-sdk/openai-compatible": "^1.0.19",
+    "@ai-sdk/anthropic": "^2.0.40",
+    "@ai-sdk/azure": "^2.0.60",
+    "@ai-sdk/deepseek": "^1.0.26",
+    "@ai-sdk/openai": "^2.0.59",
+    "@ai-sdk/openai-compatible": "^1.0.25",
     "@ai-sdk/provider": "^2.0.0",
-    "@ai-sdk/provider-utils": "^3.0.10",
-    "@ai-sdk/xai": "^2.0.23",
-    "zod": "^4.1.5"
+    "@ai-sdk/provider-utils": "^3.0.15",
+    "@ai-sdk/xai": "^2.0.30",
+    "zod": "^4.1.12"
   },
   "devDependencies": {
     "tsdown": "^0.12.9",

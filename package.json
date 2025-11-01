@@ -79,21 +79,21 @@
   },
   "dependencies": {
     "@anthropic-ai/claude-agent-sdk": "patch:@anthropic-ai/claude-agent-sdk@npm%3A0.1.1#~/.yarn/patches/@anthropic-ai-claude-agent-sdk-npm-0.1.1-d937b73fed.patch",
-    "@libsql/client": "0.14.0",
-    "@libsql/win32-x64-msvc": "^0.4.7",
+    "@libsql/client": "0.15.15",
+    "@libsql/win32-x64-msvc": "^0.5.22",
     "@napi-rs/system-ocr": "patch:@napi-rs/system-ocr@npm%3A1.0.2#~/.yarn/patches/@napi-rs-system-ocr-npm-1.0.2-59e7a78e8b.patch",
     "@strongtz/win32-arm64-msvc": "^0.4.7",
-    "font-list": "^2.0.0",
+    "font-list": "^2.0.1",
     "graceful-fs": "^4.2.11",
-    "jsdom": "26.1.0",
+    "jsdom": "27.1.0",
     "node-stream-zip": "^1.15.0",
-    "officeparser": "^4.2.0",
+    "officeparser": "^5.2.1",
     "os-proxy-config": "^1.1.2",
     "selection-hook": "^1.0.12",
-    "sharp": "^0.34.3",
+    "sharp": "^0.34.4",
     "swagger-jsdoc": "^6.2.8",
     "tesseract.js": "patch:tesseract.js@npm%3A6.0.1#~/.yarn/patches/tesseract.js-npm-6.0.1-2562a7e46d.patch",
-    "turndown": "7.2.0"
+    "turndown": "7.2.2"
   },
   "devDependencies": {
     "@agentic/exa": "^7.3.3",
@@ -358,7 +358,7 @@
     "yjs": "^13.6.27",
     "youtubei.js": "^15.0.1",
     "zipread": "^1.3.3",
-    "zod": "^4.1.5"
+    "zod": "^4.1.12"
   },
   "resolutions": {
     "@codemirror/language": "6.11.3",
